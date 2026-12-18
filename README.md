@@ -22,7 +22,7 @@ copy .env.example .env
 ```
 
 ## Environment variables
-Set `SESSION_SECRET`, `ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, and optionally `DATABASE_URL` in `.env`. Never commit `.env`.
+Set `SESSION_SECRET`, `ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, and optionally `DATABASE_URL` in `.env`. `SESSION_SECRET` is required; the application fails at startup if it is missing. Keep the same secret across restarts to preserve existing signed sessions. Relative SQLite database paths resolve from the project directory so the app and seeder use the same file. Never commit `.env`.
 
 ## Run and documentation
 ```powershell

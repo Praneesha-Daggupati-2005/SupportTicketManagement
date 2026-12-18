@@ -1,9 +1,9 @@
 import os
-import secrets
 from datetime import datetime
+from pathlib import Path
 
 from dotenv import load_dotenv
-load_dotenv()
+load_dotenv(Path(__file__).resolve().with_name(".env"))
 
 from fastapi import FastAPI, Depends, HTTPException, Request, status
 from fastapi.exceptions import RequestValidationError
@@ -24,9 +24,18 @@ import cache
 
 logger = configure_logging()
 app = FastAPI(title="Online Support Ticket Management System", version="1.0.0")
+
+
+def get_session_secret() -> str:
+    secret = os.getenv("SESSION_SECRET")
+    if not secret or not secret.strip():
+        raise RuntimeError("SESSION_SECRET must be configured in the environment")
+    return secret
+
+
 app.add_middleware(
     SessionMiddleware,
-    secret_key=os.getenv("SESSION_SECRET") or secrets.token_hex(32),
+    secret_key=get_session_secret(),
 )
 
 Base.metadata.create_all(bind=engine)
@@ -174,9 +183,7 @@ def list_tickets(user: User = Depends(get_current_user), db: Session = Depends(g
         return cached
     logger.info("Tickets cache miss: user_id=%s", user.id)
     try:
-        query = db.query(SupportTicket)
-        if user.role == "user":
-            query = query.filter(SupportTicket.user_id == user.id)
+        query = db.query(SupportTicket).filter(SupportTicket.user_id == user.id)
         tickets = query.order_by(SupportTicket.created_at.desc()).all()
         result = [ticket_response(ticket) for ticket in tickets]
         cache.set(key, result)

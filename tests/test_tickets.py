@@ -107,6 +107,32 @@ def test_missing_fields_ticket_validation_and_empty_patch(client):
     assert client.patch("/tickets/1", json={}).status_code == 422
 
 
+def test_ticket_patch_rejects_nulls_and_invalid_values(client):
+    register(client)
+    login(client)
+    ticket = create_ticket(client).json()
+    ticket_id = ticket["id"]
+
+    invalid_payloads = [
+        {"title": None},
+        {"description": None},
+        {"description": ""},
+        {"category": None},
+        {"category": "Accounts"},
+        {"priority": None},
+        {"priority": "Urgent"},
+    ]
+    for payload in invalid_payloads:
+        response = client.patch(f"/tickets/{ticket_id}", json=payload)
+        assert response.status_code == 422
+
+    unchanged = client.get(f"/tickets/{ticket_id}").json()
+    assert unchanged["title"] == ticket["title"]
+    assert unchanged["description"] == ticket["description"]
+    assert unchanged["category"] == ticket["category"]
+    assert unchanged["priority"] == ticket["priority"]
+
+
 def test_non_existing_and_no_auth(client):
     assert client.get("/tickets").status_code == 401
     assert client.get("/admin/dashboard").status_code == 401
@@ -154,6 +180,8 @@ def test_cross_user_and_admin_permissions(client, db_session):
     assert client.patch(f"/admin/tickets/{ticket['id']}", json={"priority": "High"}).status_code == 200
     assert client.patch(f"/admin/tickets/{ticket['id']}", json={"status": "Bad"}).status_code == 422
     assert client.patch(f"/admin/tickets/{ticket['id']}", json={}).status_code == 422
+    assert client.patch(f"/admin/tickets/{ticket['id']}", json={"status": None}).status_code == 422
+    assert client.patch(f"/admin/tickets/{ticket['id']}", json={"priority": None}).status_code == 422
 
     assert client.get("/dashboard").status_code == 403
     assert client.post("/tickets", json={"title": "T", "description": "D",
@@ -195,6 +223,74 @@ def test_cache_hit_miss_expiry_invalidation_and_isolation(client):
     cache.set("tickets:user:1", [{"ticket": "one"}])
     cache.set("tickets:user:2", [{"ticket": "two"}])
     assert cache.get("tickets:user:1") != cache.get("tickets:user:2")
+
+
+def test_ticket_mutations_invalidate_cached_owner_list(client):
+    register(client)
+    login(client)
+    key = "tickets:user:1"
+
+    assert client.get("/tickets").json() == []
+    assert cache.get(key) == []
+
+    created = create_ticket(client).json()
+    assert cache.get(key) is None
+    assert [t["id"] for t in client.get("/tickets").json()] == [created["id"]]
+
+    updated = client.patch(f"/tickets/{created['id']}", json={"priority": "Low"})
+    assert updated.status_code == 200
+    assert cache.get(key) is None
+    assert client.get("/tickets").json()[0]["priority"] == "Low"
+
+    deleted = client.delete(f"/tickets/{created['id']}")
+    assert deleted.status_code == 200
+    assert cache.get(key) is None
+    assert client.get("/tickets").json() == []
+
+
+def test_admin_ticket_list_is_owner_filtered_but_admin_list_is_global(client, db_session):
+    register(client, name="Owner", email="owner@example.com")
+    login(client, "owner@example.com")
+    owner_ticket = create_ticket(client, title="Owner ticket").json()
+    client.post("/logout")
+
+    admin = seed_admin(db_session)
+    db_session.add(SupportTicket(
+        title="Admin ticket", description="Owned by the administrator",
+        category="General", priority="Low", user_id=admin.id,
+    ))
+    db_session.commit()
+    admin_ticket_id = (
+        db_session.query(SupportTicket)
+        .filter(SupportTicket.user_id == admin.id)
+        .one()
+        .id
+    )
+
+    response = login(client, "admin@example.com", "adminpassword")
+    assert response.status_code == 200
+    own_tickets = client.get("/tickets")
+    assert own_tickets.status_code == 200
+    assert [ticket["id"] for ticket in own_tickets.json()] == [admin_ticket_id]
+
+    all_tickets = client.get("/admin/tickets")
+    assert all_tickets.status_code == 200
+    assert {ticket["id"] for ticket in all_tickets.json()} == {
+        owner_ticket["id"], admin_ticket_id
+    }
+
+    cache_key = f"tickets:user:{admin.id}"
+    assert cache.get(cache_key) is not None
+    update = client.patch(
+        f"/admin/tickets/{admin_ticket_id}", json={"status": "Resolved"}
+    )
+    assert update.status_code == 200
+    assert cache.get(cache_key) is None
+
+    assert client.get("/tickets").status_code == 200
+    delete = client.delete(f"/admin/tickets/{admin_ticket_id}")
+    assert delete.status_code == 200
+    assert cache.get(cache_key) is None
 
 
 def test_inactive_account_login(client, inactive_user):

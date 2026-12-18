@@ -60,10 +60,17 @@ class TicketPatch(BaseModel):
             raise ValueError("At least one field is required")
         return self
 
+    @field_validator("title", "description", "category", "priority", mode="before")
+    @classmethod
+    def reject_null_values(cls, value):
+        if value is None:
+            raise ValueError("Field may be omitted but cannot be null")
+        return value
+
     @field_validator("title", "description")
     @classmethod
     def validate_optional_text(cls, value):
-        return non_empty(value) if value is not None else value
+        return non_empty(value)
 
 
 class AdminTicketPatch(BaseModel):
@@ -75,6 +82,13 @@ class AdminTicketPatch(BaseModel):
         if not self.model_fields_set:
             raise ValueError("At least one field is required")
         return self
+
+    @field_validator("status", "priority", mode="before")
+    @classmethod
+    def reject_null_values(cls, value):
+        if value is None:
+            raise ValueError("Field may be omitted but cannot be null")
+        return value
 
 
 class TicketResponse(BaseModel):

@@ -1,0 +1,701 @@
+2026-12-18 18:57:57,485 | INFO | support_tickets | User registered: user_id=3
+2026-12-18 18:57:59,327 | INFO | support_tickets | Login success: user_id=3 role=user
+2026-12-18 18:58:02,662 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=3
+2026-12-18 18:58:04,313 | INFO | support_tickets | Tickets cache miss: user_id=3
+2026-12-18 18:58:04,313 | INFO | support_tickets | Tickets retrieved: user_id=3 count=1
+2026-12-18 18:58:05,769 | INFO | support_tickets | Tickets cache hit: user_id=3
+2026-12-18 18:58:07,477 | INFO | support_tickets | Ticket retrieved: ticket_id=1 user_id=3
+2026-12-18 18:58:09,284 | INFO | support_tickets | Ticket updated: ticket_id=1 user_id=3
+2026-12-18 18:58:11,125 | INFO | support_tickets | Ticket updated: ticket_id=1 user_id=3
+2026-12-18 18:58:12,900 | INFO | support_tickets | Ticket deleted: ticket_id=1 user_id=3
+2026-12-18 18:58:14,402 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=3
+2026-12-18 18:58:16,122 | INFO | support_tickets | Logout success: user_id=3
+2026-12-18 18:58:17,518 | WARNING | support_tickets | Unauthorized access: GET /dashboard
+2026-12-18 18:58:18,933 | WARNING | support_tickets | Unauthorized access: GET /dashboard
+2026-12-18 18:58:20,559 | INFO | support_tickets | Login success: user_id=3 role=user
+2026-12-18 18:58:22,102 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:58:22,103 | WARNING | support_tickets | Ticket not found: GET /tickets/999
+2026-12-18 18:58:23,669 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:58:23,670 | WARNING | support_tickets | Ticket not found: PUT /tickets/999
+2026-12-18 18:58:25,166 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:58:25,166 | WARNING | support_tickets | Ticket not found: DELETE /tickets/999
+2026-12-18 18:58:26,716 | WARNING | support_tickets | Request validation failure; fields=email
+2026-12-18 18:58:28,236 | WARNING | support_tickets | Duplicate email registration attempt
+2026-12-18 18:58:29,721 | WARNING | support_tickets | Request validation failure; fields=name
+2026-12-18 18:58:31,447 | WARNING | support_tickets | Failed login attempt
+2026-12-18 18:58:31,447 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:58:32,919 | WARNING | support_tickets | Failed login attempt
+2026-12-18 18:58:32,920 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:58:34,577 | WARNING | support_tickets | Failed login attempt for inactive account
+2026-12-18 18:58:34,577 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:58:36,044 | WARNING | support_tickets | Request validation failure; fields=
+2026-12-18 18:58:37,522 | WARNING | support_tickets | Request validation failure; fields=role
+2026-12-18 18:58:39,252 | INFO | support_tickets | Login success: user_id=3 role=user
+2026-12-18 18:58:40,745 | WARNING | support_tickets | Request validation failure; fields=title
+2026-12-18 18:58:42,275 | WARNING | support_tickets | Request validation failure; fields=description
+2026-12-18 18:58:43,842 | WARNING | support_tickets | Request validation failure; fields=priority
+2026-12-18 18:58:45,405 | WARNING | support_tickets | Request validation failure; fields=category
+2026-12-18 18:58:46,973 | WARNING | support_tickets | Request validation failure; fields=body
+2026-12-18 18:58:48,759 | WARNING | support_tickets | Forbidden access: GET /admin/dashboard
+2026-12-18 18:58:50,248 | INFO | support_tickets | Logout success: user_id=3
+2026-12-18 18:58:52,001 | WARNING | support_tickets | Unauthorized access: GET /admin/users
+2026-12-18 18:58:53,643 | INFO | support_tickets | Login success: user_id=3 role=user
+2026-12-18 18:58:55,582 | WARNING | support_tickets | Forbidden access: PATCH /admin/tickets/1
+2026-12-18 18:58:59,356 | INFO | support_tickets | User registered: user_id=4
+2026-12-18 18:59:01,197 | INFO | support_tickets | Login success: user_id=4 role=user
+2026-12-18 18:59:02,859 | WARNING | support_tickets | Forbidden access: GET /tickets/1
+2026-12-18 18:59:04,548 | WARNING | support_tickets | Forbidden access: PUT /tickets/1
+2026-12-18 18:59:06,213 | WARNING | support_tickets | Forbidden access: DELETE /tickets/1
+2026-12-18 18:59:07,895 | INFO | support_tickets | Logout success: user_id=4
+2026-12-18 18:59:09,535 | WARNING | support_tickets | Unauthorized access: GET /dashboard
+2026-12-18 18:59:13,273 | INFO | support_tickets | Login success: user_id=1 role=admin
+2026-12-18 18:59:14,882 | INFO | support_tickets | Admin viewed dashboard: admin_id=1
+2026-12-18 18:59:16,448 | INFO | support_tickets | Admin viewed users: admin_id=1 count=4
+2026-12-18 18:59:18,104 | INFO | support_tickets | Admin viewed tickets: admin_id=1 count=1
+2026-12-18 18:59:19,814 | WARNING | support_tickets | Request validation failure; fields=status
+2026-12-18 18:59:21,277 | INFO | support_tickets | Admin updated ticket: admin_id=1 ticket_id=1 status=In Progress priority=Low
+2026-12-18 18:59:22,774 | INFO | support_tickets | Admin updated ticket: admin_id=1 ticket_id=1 status=In Progress priority=High
+2026-12-18 18:59:24,562 | INFO | support_tickets | Admin deleted ticket: admin_id=1 ticket_id=1
+2026-12-18 18:59:25,994 | INFO | support_tickets | Admin viewed dashboard: admin_id=1
+2026-12-18 18:59:27,599 | INFO | support_tickets | Logout success: user_id=1
+2026-12-18 18:59:31,311 | INFO | support_tickets | Login success: user_id=3 role=user
+2026-12-18 18:59:32,977 | WARNING | support_tickets | Forbidden access: GET /admin/dashboard
+2026-12-18 18:59:47,333 | INFO | support_tickets | Ticket retrieved: ticket_id=1 user_id=1
+2026-12-18 18:59:47,343 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:47,343 | WARNING | support_tickets | Ticket not found: GET /tickets/99
+2026-12-18 18:59:47,350 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:47,358 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled dependency failure
+2026-12-18 18:59:47,360 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:47,368 | ERROR | support_tickets | Database failure on ticket creation
+2026-12-18 18:59:47,368 | ERROR | support_tickets | HTTP error 500: /tickets
+2026-12-18 18:59:47,379 | ERROR | support_tickets | Database failure on ticket retrieval
+2026-12-18 18:59:47,380 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:47,389 | ERROR | support_tickets | Unexpected exception on ticket update
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 225, in put_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled update failure
+2026-12-18 18:59:47,390 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:47,396 | ERROR | support_tickets | Unexpected exception on ticket deletion
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 275, in delete_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled delete failure
+2026-12-18 18:59:47,397 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:47,402 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled exception
+2026-12-18 18:59:47,403 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:47,417 | ERROR | support_tickets | Unexpected exception
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 73, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 291, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 640, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\tests\test_mocking.py", line 171, in failing_db
+    raise RuntimeError("controlled db session failure")
+RuntimeError: controlled db session failure
+2026-12-18 18:59:47,627 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:47,803 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:47,810 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:47,812 | INFO | support_tickets | Tickets cache miss: user_id=1
+2026-12-18 18:59:47,812 | INFO | support_tickets | Tickets retrieved: user_id=1 count=1
+2026-12-18 18:59:47,815 | INFO | support_tickets | Ticket retrieved: ticket_id=1 user_id=1
+2026-12-18 18:59:47,818 | INFO | support_tickets | Ticket updated: ticket_id=1 user_id=1
+2026-12-18 18:59:47,821 | INFO | support_tickets | Ticket updated: ticket_id=1 user_id=1
+2026-12-18 18:59:47,825 | INFO | support_tickets | Ticket deleted: ticket_id=1 user_id=1
+2026-12-18 18:59:47,827 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:47,827 | WARNING | support_tickets | Ticket not found: GET /tickets/1
+2026-12-18 18:59:48,011 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:48,187 | WARNING | support_tickets | Failed login attempt
+2026-12-18 18:59:48,188 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:59:48,189 | WARNING | support_tickets | Failed login attempt
+2026-12-18 18:59:48,190 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:59:48,191 | WARNING | support_tickets | Duplicate email registration attempt
+2026-12-18 18:59:48,192 | WARNING | support_tickets | Request validation failure; fields=email
+2026-12-18 18:59:48,193 | WARNING | support_tickets | Request validation failure; fields=name
+2026-12-18 18:59:48,194 | WARNING | support_tickets | Request validation failure; fields=
+2026-12-18 18:59:48,194 | WARNING | support_tickets | Request validation failure; fields=role
+2026-12-18 18:59:48,378 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:48,551 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:48,555 | WARNING | support_tickets | Request validation failure; fields=title,description,category,priority
+2026-12-18 18:59:48,557 | WARNING | support_tickets | Request validation failure; fields=title
+2026-12-18 18:59:48,559 | WARNING | support_tickets | Request validation failure; fields=description
+2026-12-18 18:59:48,561 | WARNING | support_tickets | Request validation failure; fields=priority
+2026-12-18 18:59:48,562 | WARNING | support_tickets | Request validation failure; fields=category
+2026-12-18 18:59:48,564 | WARNING | support_tickets | Request validation failure; fields=body
+2026-12-18 18:59:48,569 | WARNING | support_tickets | Unauthorized access: GET /tickets
+2026-12-18 18:59:48,570 | WARNING | support_tickets | Unauthorized access: GET /admin/dashboard
+2026-12-18 18:59:48,573 | WARNING | support_tickets | Unauthorized access: GET /admin/users
+2026-12-18 18:59:48,748 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:48,923 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:48,926 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:48,927 | WARNING | support_tickets | Ticket not found: GET /tickets/999
+2026-12-18 18:59:48,929 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:48,929 | WARNING | support_tickets | Ticket not found: PUT /tickets/999
+2026-12-18 18:59:48,931 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:48,931 | WARNING | support_tickets | Ticket not found: PATCH /tickets/999
+2026-12-18 18:59:48,932 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:48,933 | WARNING | support_tickets | Ticket not found: DELETE /tickets/999
+2026-12-18 18:59:48,934 | WARNING | support_tickets | Request validation failure; fields=ticket_id
+2026-12-18 18:59:49,114 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:49,288 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:49,293 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:49,294 | INFO | support_tickets | Logout success: user_id=1
+2026-12-18 18:59:49,476 | INFO | support_tickets | User registered: user_id=2
+2026-12-18 18:59:49,648 | INFO | support_tickets | Login success: user_id=2 role=user
+2026-12-18 18:59:49,652 | WARNING | support_tickets | Forbidden access: GET /tickets/1
+2026-12-18 18:59:49,654 | WARNING | support_tickets | Forbidden access: PUT /tickets/1
+2026-12-18 18:59:49,657 | WARNING | support_tickets | Forbidden access: PATCH /tickets/1
+2026-12-18 18:59:49,659 | WARNING | support_tickets | Forbidden access: DELETE /tickets/1
+2026-12-18 18:59:49,661 | WARNING | support_tickets | Forbidden access: GET /admin/dashboard
+2026-12-18 18:59:49,662 | WARNING | support_tickets | Forbidden access: GET /admin/users
+2026-12-18 18:59:49,664 | WARNING | support_tickets | Forbidden access: GET /admin/tickets
+2026-12-18 18:59:49,839 | INFO | support_tickets | Logout success: user_id=2
+2026-12-18 18:59:50,015 | INFO | support_tickets | Login success: user_id=3 role=admin
+2026-12-18 18:59:50,019 | INFO | support_tickets | Admin viewed dashboard: admin_id=3
+2026-12-18 18:59:50,024 | INFO | support_tickets | Admin viewed users: admin_id=3 count=3
+2026-12-18 18:59:50,027 | INFO | support_tickets | Admin viewed tickets: admin_id=3 count=1
+2026-12-18 18:59:50,032 | INFO | support_tickets | Admin updated ticket: admin_id=3 ticket_id=1 status=Resolved priority=High
+2026-12-18 18:59:50,035 | INFO | support_tickets | Admin updated ticket: admin_id=3 ticket_id=1 status=Resolved priority=High
+2026-12-18 18:59:50,038 | WARNING | support_tickets | Request validation failure; fields=status
+2026-12-18 18:59:50,042 | WARNING | support_tickets | Request validation failure; fields=body
+2026-12-18 18:59:50,044 | WARNING | support_tickets | Forbidden access: GET /dashboard
+2026-12-18 18:59:50,046 | WARNING | support_tickets | Forbidden access: POST /tickets
+2026-12-18 18:59:50,237 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:50,425 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:50,432 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:50,609 | INFO | support_tickets | Logout success: user_id=1
+2026-12-18 18:59:50,785 | INFO | support_tickets | Login success: user_id=2 role=admin
+2026-12-18 18:59:50,790 | INFO | support_tickets | Admin deleted ticket: admin_id=2 ticket_id=1
+2026-12-18 18:59:50,792 | INFO | support_tickets | Logout success: user_id=2
+2026-12-18 18:59:50,793 | WARNING | support_tickets | Unauthorized access: GET /tickets
+2026-12-18 18:59:50,973 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:51,160 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:51,162 | INFO | support_tickets | Tickets cache miss: user_id=1
+2026-12-18 18:59:51,163 | INFO | support_tickets | Tickets retrieved: user_id=1 count=0
+2026-12-18 18:59:51,165 | INFO | support_tickets | Tickets cache hit: user_id=1
+2026-12-18 18:59:51,168 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:51,170 | INFO | support_tickets | Tickets cache miss: user_id=1
+2026-12-18 18:59:51,170 | INFO | support_tickets | Tickets retrieved: user_id=1 count=1
+2026-12-18 18:59:51,528 | WARNING | support_tickets | Failed login attempt for inactive account
+2026-12-18 18:59:51,528 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:59:52,700 | INFO | support_tickets | Ticket retrieved: ticket_id=1 user_id=1
+2026-12-18 18:59:52,712 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:52,712 | WARNING | support_tickets | Ticket not found: GET /tickets/99
+2026-12-18 18:59:52,718 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:52,726 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled dependency failure
+2026-12-18 18:59:52,727 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:52,737 | ERROR | support_tickets | Database failure on ticket creation
+2026-12-18 18:59:52,737 | ERROR | support_tickets | HTTP error 500: /tickets
+2026-12-18 18:59:52,743 | ERROR | support_tickets | Database failure on ticket retrieval
+2026-12-18 18:59:52,744 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:52,750 | ERROR | support_tickets | Unexpected exception on ticket update
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 225, in put_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled update failure
+2026-12-18 18:59:52,751 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:52,757 | ERROR | support_tickets | Unexpected exception on ticket deletion
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 275, in delete_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled delete failure
+2026-12-18 18:59:52,758 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:52,763 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled exception
+2026-12-18 18:59:52,764 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:52,772 | ERROR | support_tickets | Unexpected exception
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 73, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 291, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 640, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\tests\test_mocking.py", line 171, in failing_db
+    raise RuntimeError("controlled db session failure")
+RuntimeError: controlled db session failure
+2026-12-18 18:59:52,982 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:53,176 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:53,185 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:53,188 | INFO | support_tickets | Tickets cache miss: user_id=1
+2026-12-18 18:59:53,190 | INFO | support_tickets | Tickets retrieved: user_id=1 count=1
+2026-12-18 18:59:53,194 | INFO | support_tickets | Ticket retrieved: ticket_id=1 user_id=1
+2026-12-18 18:59:53,200 | INFO | support_tickets | Ticket updated: ticket_id=1 user_id=1
+2026-12-18 18:59:53,207 | INFO | support_tickets | Ticket updated: ticket_id=1 user_id=1
+2026-12-18 18:59:53,212 | INFO | support_tickets | Ticket deleted: ticket_id=1 user_id=1
+2026-12-18 18:59:53,215 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:53,216 | WARNING | support_tickets | Ticket not found: GET /tickets/1
+2026-12-18 18:59:53,441 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:53,673 | WARNING | support_tickets | Failed login attempt
+2026-12-18 18:59:53,673 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:59:53,676 | WARNING | support_tickets | Failed login attempt
+2026-12-18 18:59:53,677 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:59:53,679 | WARNING | support_tickets | Duplicate email registration attempt
+2026-12-18 18:59:53,682 | WARNING | support_tickets | Request validation failure; fields=email
+2026-12-18 18:59:53,684 | WARNING | support_tickets | Request validation failure; fields=name
+2026-12-18 18:59:53,686 | WARNING | support_tickets | Request validation failure; fields=
+2026-12-18 18:59:53,689 | WARNING | support_tickets | Request validation failure; fields=role
+2026-12-18 18:59:54,024 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:54,271 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:54,278 | WARNING | support_tickets | Request validation failure; fields=title,description,category,priority
+2026-12-18 18:59:54,282 | WARNING | support_tickets | Request validation failure; fields=title
+2026-12-18 18:59:54,286 | WARNING | support_tickets | Request validation failure; fields=description
+2026-12-18 18:59:54,291 | WARNING | support_tickets | Request validation failure; fields=priority
+2026-12-18 18:59:54,295 | WARNING | support_tickets | Request validation failure; fields=category
+2026-12-18 18:59:54,298 | WARNING | support_tickets | Request validation failure; fields=body
+2026-12-18 18:59:54,311 | WARNING | support_tickets | Unauthorized access: GET /tickets
+2026-12-18 18:59:54,314 | WARNING | support_tickets | Unauthorized access: GET /admin/dashboard
+2026-12-18 18:59:54,318 | WARNING | support_tickets | Unauthorized access: GET /admin/users
+2026-12-18 18:59:54,596 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:54,818 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:54,824 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:54,825 | WARNING | support_tickets | Ticket not found: GET /tickets/999
+2026-12-18 18:59:54,828 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:54,828 | WARNING | support_tickets | Ticket not found: PUT /tickets/999
+2026-12-18 18:59:54,830 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:54,831 | WARNING | support_tickets | Ticket not found: PATCH /tickets/999
+2026-12-18 18:59:54,833 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:54,833 | WARNING | support_tickets | Ticket not found: DELETE /tickets/999
+2026-12-18 18:59:54,835 | WARNING | support_tickets | Request validation failure; fields=ticket_id
+2026-12-18 18:59:55,033 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:55,214 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:55,218 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:55,223 | INFO | support_tickets | Logout success: user_id=1
+2026-12-18 18:59:55,410 | INFO | support_tickets | User registered: user_id=2
+2026-12-18 18:59:55,590 | INFO | support_tickets | Login success: user_id=2 role=user
+2026-12-18 18:59:55,595 | WARNING | support_tickets | Forbidden access: GET /tickets/1
+2026-12-18 18:59:55,597 | WARNING | support_tickets | Forbidden access: PUT /tickets/1
+2026-12-18 18:59:55,599 | WARNING | support_tickets | Forbidden access: PATCH /tickets/1
+2026-12-18 18:59:55,601 | WARNING | support_tickets | Forbidden access: DELETE /tickets/1
+2026-12-18 18:59:55,603 | WARNING | support_tickets | Forbidden access: GET /admin/dashboard
+2026-12-18 18:59:55,606 | WARNING | support_tickets | Forbidden access: GET /admin/users
+2026-12-18 18:59:55,607 | WARNING | support_tickets | Forbidden access: GET /admin/tickets
+2026-12-18 18:59:55,793 | INFO | support_tickets | Logout success: user_id=2
+2026-12-18 18:59:55,971 | INFO | support_tickets | Login success: user_id=3 role=admin
+2026-12-18 18:59:55,974 | INFO | support_tickets | Admin viewed dashboard: admin_id=3
+2026-12-18 18:59:55,979 | INFO | support_tickets | Admin viewed users: admin_id=3 count=3
+2026-12-18 18:59:55,982 | INFO | support_tickets | Admin viewed tickets: admin_id=3 count=1
+2026-12-18 18:59:55,985 | INFO | support_tickets | Admin updated ticket: admin_id=3 ticket_id=1 status=Resolved priority=High
+2026-12-18 18:59:55,990 | INFO | support_tickets | Admin updated ticket: admin_id=3 ticket_id=1 status=Resolved priority=High
+2026-12-18 18:59:55,992 | WARNING | support_tickets | Request validation failure; fields=status
+2026-12-18 18:59:55,994 | WARNING | support_tickets | Request validation failure; fields=body
+2026-12-18 18:59:55,996 | WARNING | support_tickets | Forbidden access: GET /dashboard
+2026-12-18 18:59:55,997 | WARNING | support_tickets | Forbidden access: POST /tickets
+2026-12-18 18:59:56,178 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:56,362 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:56,367 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:56,551 | INFO | support_tickets | Logout success: user_id=1
+2026-12-18 18:59:56,732 | INFO | support_tickets | Login success: user_id=2 role=admin
+2026-12-18 18:59:56,737 | INFO | support_tickets | Admin deleted ticket: admin_id=2 ticket_id=1
+2026-12-18 18:59:56,739 | INFO | support_tickets | Logout success: user_id=2
+2026-12-18 18:59:56,740 | WARNING | support_tickets | Unauthorized access: GET /tickets
+2026-12-18 18:59:56,925 | INFO | support_tickets | User registered: user_id=1
+2026-12-18 18:59:57,099 | INFO | support_tickets | Login success: user_id=1 role=user
+2026-12-18 18:59:57,103 | INFO | support_tickets | Tickets cache miss: user_id=1
+2026-12-18 18:59:57,104 | INFO | support_tickets | Tickets retrieved: user_id=1 count=0
+2026-12-18 18:59:57,107 | INFO | support_tickets | Tickets cache hit: user_id=1
+2026-12-18 18:59:57,110 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:57,111 | INFO | support_tickets | Tickets cache miss: user_id=1
+2026-12-18 18:59:57,112 | INFO | support_tickets | Tickets retrieved: user_id=1 count=1
+2026-12-18 18:59:57,468 | WARNING | support_tickets | Failed login attempt for inactive account
+2026-12-18 18:59:57,468 | WARNING | support_tickets | Unauthorized access: POST /login
+2026-12-18 18:59:58,651 | INFO | support_tickets | Ticket retrieved: ticket_id=1 user_id=1
+2026-12-18 18:59:58,658 | WARNING | support_tickets | Ticket not found
+2026-12-18 18:59:58,658 | WARNING | support_tickets | Ticket not found: GET /tickets/99
+2026-12-18 18:59:58,664 | INFO | support_tickets | Ticket created: ticket_id=1 user_id=1
+2026-12-18 18:59:58,669 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled dependency failure
+2026-12-18 18:59:58,671 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:58,678 | ERROR | support_tickets | Database failure on ticket creation
+2026-12-18 18:59:58,678 | ERROR | support_tickets | HTTP error 500: /tickets
+2026-12-18 18:59:58,684 | ERROR | support_tickets | Database failure on ticket retrieval
+2026-12-18 18:59:58,684 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:58,691 | ERROR | support_tickets | Unexpected exception on ticket update
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 225, in put_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled update failure
+2026-12-18 18:59:58,691 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:58,697 | ERROR | support_tickets | Unexpected exception on ticket deletion
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 275, in delete_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled delete failure
+2026-12-18 18:59:58,697 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:58,702 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled exception
+2026-12-18 18:59:58,704 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 18:59:58,709 | ERROR | support_tickets | Unexpected exception
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 73, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 291, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 640, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\tests\test_mocking.py", line 171, in failing_db
+    raise RuntimeError("controlled db session failure")
+RuntimeError: controlled db session failure
+2026-12-18 19:00:00,023 | ERROR | support_tickets | Database failure on ticket creation
+2026-12-18 19:00:00,024 | ERROR | support_tickets | HTTP error 500: /tickets
+2026-12-18 19:00:01,235 | ERROR | support_tickets | Database failure on ticket retrieval
+2026-12-18 19:00:01,236 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 19:00:02,418 | ERROR | support_tickets | Unexpected exception on ticket update
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 225, in put_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled update failure
+2026-12-18 19:00:02,420 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 19:00:03,584 | ERROR | support_tickets | Unexpected exception on ticket deletion
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 275, in delete_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled delete failure
+2026-12-18 19:00:03,587 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 19:00:04,759 | ERROR | support_tickets | Unexpected exception on ticket retrieval
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\main.py", line 206, in get_ticket
+    ticket = db.query(SupportTicket).filter(SupportTicket.id == ticket_id).first()
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\unittest\mock.py", line 1226, in _execute_mock_call
+    raise effect
+RuntimeError: controlled exception
+2026-12-18 19:00:04,760 | ERROR | support_tickets | HTTP error 500: /tickets/1
+2026-12-18 19:00:05,925 | ERROR | support_tickets | Unexpected exception
+Traceback (most recent call last):
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 73, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 291, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 640, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "C:\Users\prane\Downloads\FastAPI\SupportTicketManagement\tests\test_mocking.py", line 171, in failing_db
+    raise RuntimeError("controlled db session failure")
+RuntimeError: controlled db session failure
